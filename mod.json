@@ -3,10 +3,10 @@
   "id": "agent-board",
   "name": {"en": "Agent board", "tr": "Ajan panosu"},
   "about": {
-    "en": "Every agent as a card, sorted by who needs you first. A click goes there.",
-    "tr": "Her ajan bir kart, sana ihtiyacı olan en üstte. Tıklayınca oraya gider."
+    "en": "A panel with every agent as a card: who needs you is at the top, with how long it has been so. A click goes there.",
+    "tr": "Yan panelde her ajan bir kart: sana ihtiyacı olan en üstte, ne zamandır öyle olduğu yanında. Tıklayınca oraya gider."
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "weavr-dev",
   "home": "https://github.com/weavr-dev/mod-agent-board",
   "panel": {"side": "right", "size": 300},
